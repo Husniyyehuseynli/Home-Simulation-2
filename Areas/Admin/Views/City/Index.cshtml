@@ -1,0 +1,12 @@
+﻿@using Home_Simulation_2.Entities.Base
+@model List<City>
+
+<a href="/Admin/City/Create">Create</a>
+
+@foreach (var item in Model)
+{
+    <div>
+        <h3>@item.Name</h3>
+        <a href="/Admin/City/Delete/@item.Id">Delete</a>
+    </div>
+}
